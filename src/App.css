@@ -1,0 +1,23 @@
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+main {
+  padding: 40px;
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+.card {
+  background: #1e293b;
+  color: white;
+  padding: 25px;
+  margin: 30px 0;
+  border-radius: 15px;
+  border: 1px solid #38bdf8;
+}
