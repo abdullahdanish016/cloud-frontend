@@ -12,7 +12,7 @@ function App() {
         <p>Linux | Docker | React | Docker Hub | Jenkins</p>
       </div>
 
-      <p>Application Version: 1.0</p>
+      <p>Application Version: 2.0</p>
     </main>
   )
 }
