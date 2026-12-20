@@ -28,3 +28,6 @@ dist/
 .env.*
 coverage/
 test-results/
+
+# Generated test reports
+test-results/
