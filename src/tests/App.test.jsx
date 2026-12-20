@@ -6,10 +6,10 @@ afterEach(cleanup)
 
 describe('Cloud Computing Frontend', () => {
 
-  it('displays the project title', () => {
+  it('displays the project title - failure demo', () => {
     render(<App />)
     expect(screen.getByRole('heading', {
-      name: 'Cloud Computing & DevOps'
+      name: 'Invalid Project Title'
     })).toBeInTheDocument()
   })
 
